@@ -1,5 +1,8 @@
-# 案例以教程的一个vue项目作为基础进行改造，包括通过使用ElementUI进行页面布局改造，使用了其中的tab、按钮、table、提示等组件。
-# 另外调整使用了vue-moment，可以不用自己写日期的转换过滤器。
+ 案例以教程的一个vue项目作为基础进行改造，包括通过使用ElementUI进行页面布局改造，使用了其中的tab、按钮、table、提示等组件。
+ 另外调整使用了vue-moment，可以不用自己写日期的转换过滤器。
+
+***
+
 **（1）安装配置**
 1.安装vuecli后，cd到程序目录初始化simple模版
    npm install -g vue-cli
@@ -33,7 +36,8 @@ UL-CSS效果，其中使用了很多css效果，css由scss编写的。checkbox�
 、![](https://segmentfault.com/img/bV9S1I?w=1007&h=422)
  
 ElementUI效果，整个app.vue的div使用其进行布局，行是flex布局，可以自动居中，并且是响应式，设置md sg的区别。
-
+![](https://segmentfault.com/img/bV9ThP?w=1365&h=729)
+这里使用的工具是vscode，特别好的工具。
 **（3）分享**
 1、created()钩子函数，进行了data数据的初始化，如果有本地数据取本地数据，没有默认push了几条数据。
 2、ElementUI的el-table-column百分比宽度写法如 min-width ="50%"
